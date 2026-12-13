@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jhonnia Resto — Reservasi Buka Puasa Ramadhan 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f8ff;--card:#fff;--ink:#0b1b33;--mut:#5b6b85;--line:#dbe6f5;--b1:#1c63d6;--b2:#3b8bff;--b3:#eaf3ff;--ok:#0f9d6b;--bad:#d6364b;--sh:0 10px 30px rgba(11,61,145,.10);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#1c63d6;z-index:60}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rgba(255,255,255,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em}
+.logo i{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--b1),var(--b2));display:grid;place-items:center;color:#fff;font-style:normal;font-size:18px}
+.tabs{display:flex;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:6px;margin-top:22px;box-shadow:var(--sh)}.tabs button{flex:1;border:0;background:transparent;font:inherit;font-weight:700;font-size:14px;color:var(--mut);padding:12px 8px;border-radius:12px;cursor:pointer;transition:.2s}.tabs button.on{background:linear-gradient(135deg,var(--b1),var(--b2));color:#fff}
+.btn{border:0;cursor:pointer;font:inherit;font-weight:700;border-radius:12px;padding:12px 20px;background:linear-gradient(135deg,var(--b1),var(--b2));color:#fff;box-shadow:0 8px 20px rgba(29,111,232,.3);transition:.2s;text-decoration:none;display:inline-block}
+.btn:hover{transform:translateY(-1px)}.btn:disabled{opacity:.5;cursor:not-allowed;transform:none}
+.btn.ghost{background:var(--card);color:var(--b1);box-shadow:none;border:1px solid var(--line)}.btn.sm{padding:8px 14px;font-size:13px;margin-left:14px}
+.hero{background:radial-gradient(900px 400px at 85% -10%,#ffffff55,transparent),linear-gradient(135deg,#1c63d6,#3b8bff 60%,#7ab8ff);color:#fff;padding:42px 0 92px;position:relative;overflow:hidden}
+.hero h1{font-size:clamp(32px,6vw,56px);line-height:1.08;letter-spacing:-.03em;margin:14px 0;font-weight:800;max-width:720px}
+.hero p{max-width:560px;color:#d6e6ff;font-size:17px;margin:0 0 26px}
+.chip{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:7px 14px;border-radius:99px;font-size:13px;font-weight:600}
+.hero .btn{background:#fff;color:var(--b1);box-shadow:0 10px 24px rgba(0,0,0,.2)}.hero .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-62px;position:relative}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--sh)}
+.stat b{display:block;font-size:26px;letter-spacing:-.02em;color:var(--b1)}.stat span{font-size:13px;color:var(--mut);font-weight:500}
+section{padding:24px 0 0}h2{font-size:clamp(24px,4vw,34px);letter-spacing:-.02em;margin:0 0 6px}.sub{color:var(--mut);margin:0 0 24px}
+.grid{display:grid;grid-template-columns:1.6fr 1fr;gap:22px;align-items:start}@media(max-width:860px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--sh)}
+.step{display:flex;align-items:center;gap:12px;margin:0 0 16px;font-weight:800;font-size:17px}
+.step em{width:30px;height:30px;border-radius:50%;background:var(--b3);color:var(--b2);display:grid;place-items:center;font-style:normal;font-size:14px}
+.step+.row,.fg+.fg{margin-top:0}.blk+.blk{margin-top:28px;padding-top:26px;border-top:1px dashed var(--line)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:560px){.row{grid-template-columns:1fr}}
+label{display:block;font-size:13px;font-weight:700;margin:0 0 6px}.hint{font-size:12px;color:var(--mut);margin-top:5px;font-weight:500}
+input,select,textarea{width:100%;font:inherit;font-size:15px;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);outline:0;transition:.15s}
+input:focus,select:focus,textarea:focus{border-color:var(--b2);box-shadow:0 0 0 4px rgba(29,111,232,.15)}
+.fg{margin-bottom:14px}
+.qty{display:flex;gap:8px}.qty button{width:48px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--b2);font-size:20px;font-weight:700;cursor:pointer}.qty input{text-align:center;font-weight:700}
+.areas{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:560px){.areas{grid-template-columns:1fr}}
+.area{border:1.5px solid var(--line);border-radius:16px;padding:16px;cursor:pointer;transition:.18s;background:var(--card);text-align:left;font:inherit;color:inherit}
+.area:hover{border-color:var(--b2)}.area.on{border-color:var(--b2);background:var(--b3);box-shadow:0 0 0 3px rgba(29,111,232,.15)}
+.area:disabled{opacity:.5;cursor:not-allowed}.area .ic{font-size:24px}.area b{display:block;margin-top:6px}.area small{color:var(--mut);font-size:12.5px;display:block}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:3px 9px;border-radius:99px;background:var(--b3);color:var(--b2);margin-top:8px}
+.units{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin-top:14px}
+.unit{border:1.5px solid var(--line);border-radius:14px;padding:12px;cursor:pointer;background:var(--card);font:inherit;color:inherit;text-align:left;transition:.15s}
+.unit b{display:block;font-size:14px}.unit small{color:var(--mut);font-size:12px}
+.unit.on{background:linear-gradient(135deg,var(--b1),var(--b2));color:#fff;border-color:transparent}.unit.on small{color:#d6e6ff}
+.unit:disabled{opacity:.45;cursor:not-allowed;background:var(--b3);text-decoration:line-through}
+.note{border-radius:14px;padding:13px 15px;font-size:13.5px;margin-top:14px;font-weight:500;background:var(--b3);color:var(--b1)}.note.warn{background:#fff1f2;color:#9f1239}.sum{position:sticky;top:86px}.sum h3{margin:0 0 14px}
+.li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}.li span{color:var(--mut)}.li b{text-align:right}
+.dp{margin:16px 0;border-radius:16px;padding:18px;background:linear-gradient(135deg,var(--b1),var(--b2));color:#fff}.dp small{opacity:.85}.dp b{display:block;font-size:28px;letter-spacing:-.02em}
+.chk{display:flex;gap:10px;font-size:13px;color:var(--mut);margin:14px 0;font-weight:500}.chk input{width:20px;height:20px;margin-top:2px;flex:none;accent-color:var(--b2)}
+.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}@media(max-width:760px){.rules{grid-template-columns:1fr}}
+.rule{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}.rule i{font-style:normal;font-size:22px;font-weight:800;color:var(--b2)}.rule b{display:block;margin:6px 0 4px}.rule p{margin:0;font-size:14px;color:var(--mut)}
+.bar{height:10px;border-radius:99px;background:var(--b3);overflow:hidden;margin:8px 0 4px}.bar div{height:100%;background:linear-gradient(90deg,var(--b2),var(--b1));border-radius:99px;transition:.4s}
+.av{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}@media(max-width:760px){.av{grid-template-columns:1fr 1fr}}
+.av .cell{border:1px solid var(--line);border-radius:16px;padding:16px;background:var(--card)}.av .cell b{font-size:22px;color:var(--b1)}.pill{display:inline-block;padding:3px 10px;border-radius:99px;font-size:12px;font-weight:700}.pill.y{background:#dcfce7;color:#166534}.pill.n{background:#fef3c7;color:#92400e}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:16px;margin-top:16px}
+table{border-collapse:collapse;width:100%;min-width:1080px;font-size:14px}th{background:var(--b3);text-align:left;padding:12px 14px;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--mut)}td{padding:12px 14px;border-top:1px solid var(--line);vertical-align:top}
+.ib{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:7px 10px;cursor:pointer;font:inherit;font-size:13px;font-weight:600;color:var(--ink);text-decoration:none;display:inline-block}.ib.d{color:var(--bad)}
+.ahead{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:18px}.ctrl{display:flex;gap:10px;flex-wrap:wrap}.ctrl select{width:auto;min-width:250px}.ctrl .btn{padding:12px 18px}.ctrl .btn.ghost{box-shadow:none}
+.dg{display:grid;grid-template-columns:1.5fr 1fr;gap:22px;align-items:start}@media(max-width:1000px){.dg{grid-template-columns:1fr}}.dg h3{margin:0 0 14px}
+.sec{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px;gap:10px}.sec h3{margin:0}.sec small{color:var(--mut);font-weight:600}
+.tg{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px}.tg.u{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.tbl{border:1.5px solid;border-radius:14px;padding:11px 12px;font-size:12.5px;font-weight:600}.tbl b{display:block;font-size:14px}.tbl small{display:block;font-size:11.5px;font-weight:500;opacity:.85;margin-top:2px}
+.tbl.free{background:#e7f8f0;border-color:#8fd9ba;color:#0b6b49}.tbl.part{background:#fff6dd;border-color:#f0cf7a;color:#8a5b00}.tbl.full{background:#fde8ec;border-color:#f2a0ae;color:#a3182f}
+.dots{display:flex;gap:4px;margin:7px 0 5px}.dots i{width:10px;height:10px;border-radius:50%;background:currentColor;opacity:.22}.dots i.o{opacity:1}
+.lg{display:flex;gap:18px;flex-wrap:wrap;align-items:center;font-size:13px;font-weight:600}.lg span[style]::before{content:"";display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:7px;vertical-align:-1px;background:var(--c)}
+#adminView:fullscreen{background:var(--bg);overflow:auto}
+.mini{width:auto;padding:7px 10px;font-size:13px;border-radius:10px;font-weight:700;cursor:pointer}.mini.ok{background:#dcfce7;color:#166534;border-color:#86e0a8}.mini.no{background:#fef3c7;color:#92400e;border-color:#f3d37c}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.tools>*{flex:1;min-width:160px}
+footer{margin-top:44px;background:#1c63d6;color:#e3efff;padding:34px 0;font-size:14px}footer b{color:#fff}.adm{display:inline-block;margin-top:14px;color:#cfe3ff;font-size:11px;text-decoration:none;opacity:.6}.adm:hover{opacity:1}
+.modal{position:fixed;inset:0;background:rgba(5,15,40,.6);backdrop-filter:blur(6px);display:none;place-items:center;padding:20px;z-index:100}.modal.on{display:grid}
+.mb{background:var(--card);border-radius:24px;max-width:460px;width:100%;padding:30px;text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.35);animation:pop .25s}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.97)}}
+.ok{width:68px;height:68px;border-radius:50%;background:#dcfce7;color:var(--ok);display:grid;place-items:center;font-size:34px;margin:0 auto 12px}
+#toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#0b1b33;color:#fff;padding:12px 20px;border-radius:14px;font-weight:600;font-size:14px;z-index:200;opacity:0;pointer-events:none;transition:.25s;max-width:90vw}#toast.on{opacity:1}
+.hid{display:none!important}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <div class="logo"><i>J</i><span>Jhonnia Resto</span></div>
+  <a class="btn sm" target="_blank" rel="noopener" href="https://wa.me/6282269273541">WhatsApp Admin</a>
+</div></header>
+
+<div id="publicView">
+<div class="hero"><div class="wrap">
+  <span class="chip">Ramadhan 1448 H · 8 Februari – 9 Maret 2027</span>
+  <h1>Buka puasa bersama, tempat sudah pasti.</h1>
+  <p>Pilih tanggal dan area favorit Anda, kirim reservasi, lalu selesaikan menu dan DP lewat WhatsApp. Tidak sampai 2 menit.</p>
+  <button class="btn" data-tab="booking">Pesan Sekarang</button> <button class="btn ghost" data-tab="cek">Cek Ketersediaan</button>
+</div></div>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><b>30 Hari</b><span>Buka puasa Ramadhan</span></div>
+    <div class="stat"><b>23 Meja</b><span>Lantai 1 · 92 kursi</span></div>
+    <div class="stat"><b>Rp20rb</b><span>DP minimal per orang</span></div>
+    <div class="stat"><b>13 Unit</b><span>Room, sofa &amp; depan room</span></div>
+  </div>
+
+  <div class="tabs" id="tabs"><button class="on" data-tab="booking">Reservasi</button><button data-tab="cek">Cek Ketersediaan</button><button data-tab="aturan">Informasi Reservasi</button></div>
+
+  <section id="booking" class="panel">
+    <h2>Form Reservasi</h2><p class="sub">Isi 3 langkah di bawah. Ringkasan pesanan Anda tampil otomatis di samping.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="blk">
+          <div class="step"><em>1</em>Data Pemesan</div>
+          <div class="row">
+            <div class="fg"><label for="name">Nama lengkap</label><input id="name" placeholder="Contoh: Budi Santoso" autocomplete="name"></div>
+            <div class="fg"><label for="phone">Nomor WhatsApp</label><input id="phone" type="tel" inputmode="tel" placeholder="08xxxxxxxxxx" autocomplete="tel"></div>
+          </div>
+        </div>
+        <div class="blk">
+          <div class="step"><em>2</em>Tanggal &amp; Jumlah Tamu</div>
+          <div class="row">
+            <div class="fg"><label for="date">Tanggal buka puasa</label><select id="date"></select></div>
+            <div class="fg"><label for="guests">Jumlah tamu</label><div class="qty"><button type="button" id="minus" aria-label="Kurangi">−</button><input id="guests" type="number" min="1" max="92" value="4" inputmode="numeric"><button type="button" id="plus" aria-label="Tambah">+</button></div></div>
+          </div>
+        </div>
+        <div class="blk">
+          <div class="step"><em>3</em>Pilih Area</div>
+          <div class="areas" id="areas"></div>
+          <div id="areaDetail"></div>
+          <div class="fg" style="margin-top:20px"><label for="notes">Catatan <span style="font-weight:500;color:var(--mut)">(opsional)</span></label><input id="notes" placeholder="Contoh: datang jam 17.30, acara keluarga"></div>
+        </div>
+      </div>
+
+      <aside class="card sum">
+        <h3>Ringkasan Pesanan</h3>
+        <div id="summary"></div>
+        <div class="dp"><small>Minimal DP 50%</small><b id="dpv">Rp 0</b><small>Rp 20.000 × jumlah tamu</small></div>
+        <label class="chk"><input type="checkbox" id="agree"><span>Saya setuju jadwal sudah pasti (<b>no-cancel</b>) dan bersedia DP minimal 50%. Menu dipilih lewat WhatsApp.</span></label>
+        <button class="btn" id="submit" style="width:100%">Kirim Reservasi</button>
+        <div class="hint" style="text-align:center;margin-top:10px">Setelah dikirim, Anda diarahkan ke WhatsApp admin.</div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="cek" class="panel hid">
+    <h2>Cek Ketersediaan</h2><p class="sub">Data diperbarui otomatis setiap ada reservasi masuk.</p>
+    <div class="card">
+      <label for="cdate">Pilih tanggal</label><select id="cdate" style="max-width:380px"></select>
+      <div class="av" id="avGrid"></div>
+      <div style="margin-top:20px"><b>Kuota Meja Lantai 1</b><div class="bar"><div id="f1bar"></div></div><div class="hint" id="f1txt"></div></div>
+    </div>
+  </section>
+
+  <section id="aturan" class="panel hid">
+    <h2>Informasi Reservasi</h2><p class="sub">Biar nyaman untuk semua tamu.</p>
+    <div class="rules">
+      <div class="rule"><i>01</i><b>DP minimal 50%</b><p>Estimasi Rp 20.000 per orang. Contoh 4 orang = minimal Rp 80.000.</p></div>
+      <div class="rule"><i>02</i><b>Fix booking, no-cancel</b><p>Setelah dikonfirmasi admin, reservasi tidak dapat dibatalkan.</p></div>
+      <div class="rule"><i>03</i><b>Menu via WhatsApp</b><p>Daftar menu dikirim admin ke WhatsApp setelah reservasi masuk.</p></div>
+    </div>
+  </section>
+</div>
+</div>
+
+<div id="adminView" class="hid"><div class="wrap" style="padding-top:36px;max-width:1360px">
+  <div class="ahead"><div><h2>Dashboard Admin</h2><p class="sub" style="margin:0">Pantau tempat secara langsung dan kelola reservasi.</p><div style="margin-top:8px"><span class="pill n" id="syncState"></span></div></div>
+    <div class="ctrl"><select id="dDate"></select><button class="btn" id="wiBtn">+ Booking On the Spot</button><button class="btn ghost" id="rcBtn">Salin Rekap</button><button class="btn ghost" id="fsBtn">Layar Penuh</button><button class="btn ghost" id="backBtn">Keluar Admin</button></div></div>
+  <div class="tabs" id="aTabs" style="margin-top:0"><button class="on" data-at="denah">Denah Tempat</button><button data-at="daftar">Daftar Reservasi</button><button data-at="menu">Rekap Menu</button></div>
+  <div id="pDenah" style="margin-top:20px">
+    <div class="av" id="dStats" style="margin-top:0;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))"></div>
+    <div class="card" style="margin-top:18px;padding:16px 22px"><div class="lg"><span style="--c:#2bb583">Kosong</span><span style="--c:#f0b429">Terisi sebagian</span><span style="--c:#e5484d">Sudah dibooking</span><label class="chk" style="margin:0 0 0 auto"><input type="checkbox" id="showNames"><span>Tampilkan nama pemesan</span></label></div></div>
+    <div class="dg" style="margin-top:18px">
+      <div class="card"><div class="sec"><h3>Lantai 1</h3><small>23 meja · 92 kursi</small></div><div class="tg" id="t1grid"></div></div>
+      <div style="display:grid;gap:18px">
+        <div class="card"><div class="sec"><h3>Room</h3></div><div class="tg u" id="dRoom"></div></div>
+        <div class="card"><div class="sec"><h3>Sofa Lantai 2</h3></div><div class="tg u" id="dSofa"></div></div>
+        <div class="card"><div class="sec"><h3>Depan Room</h3></div><div class="tg u" id="dDepan"></div></div>
+        <div class="card"><div class="sec"><h3>Tamu Tanggal Ini</h3><small id="gSub"></small></div><div id="gList"></div></div>
+      </div>
+    </div>
+  </div>
+  <div id="pDaftar" class="hid" style="margin-top:20px">
+    <div class="av" id="aStats" style="margin-top:0;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))"></div>
+    <div class="tools"><select id="aFilter"></select><select id="aStatus"><option value="">Semua status</option><option value="nodp">Belum DP</option><option value="Cash">DP Cash</option><option value="QRIS">DP QRIS</option><option value="nomenu">Menu belum dipilih</option><option value="noarr">Belum datang</option></select><input id="aSearch" placeholder="Cari nama / WhatsApp"><button class="btn" id="csv">Unduh Excel (.csv)</button></div>
+    <div class="tw"><table><thead><tr><th>Tanggal</th><th>Pemesan</th><th>Tamu</th><th>Area &amp; Unit</th><th>Min. DP</th><th>Status DP</th><th>Menu</th><th>Kehadiran</th><th></th></tr></thead><tbody id="aBody"></tbody></table></div>
+    <div class="hint" id="aEmpty"></div>
+  </div>
+  <div id="pMenu" class="hid" style="margin-top:20px">
+    <div class="dg" style="grid-template-columns:1fr 1.15fr">
+      <div style="display:grid;gap:18px">
+        <div class="card"><div class="sec"><h3>Input Pesanan dari WhatsApp</h3></div>
+          <div class="row"><div class="fg"><label for="mDate">Tanggal</label><select id="mDate"></select></div><div class="fg"><label for="mBook">Atas nama reservasi</label><select id="mBook"></select></div></div>
+          <div class="fg"><label for="mText">Tempel (copy-paste) pesanan dari WhatsApp pelanggan</label><textarea id="mText" rows="7" placeholder="Contoh:&#10;nasi goreng ayam 3&#10;2 ayam geprek jogja&#10;teh es x4&#10;mineral botol 2"></textarea><div class="hint">Satu menu per baris. Format 3 nasi goreng ayam, nasi goreng ayam 3, atau nasi goreng ayam x3 sama-sama terbaca.</div></div>
+          <button class="btn" id="mParse">Baca Otomatis</button>
+          <div id="mPrev" style="margin-top:14px"></div>
+        </div>
+        <div class="card"><div class="sec"><h3>Katalog Menu</h3><small>Daftar menu yang dikenali sistem</small></div>
+          <textarea id="mCat" rows="11"></textarea>
+          <div class="hint">Tulis # Makanan atau # Minuman sebagai judul, lalu satu menu per baris. Nama lain (opsional) ditulis setelah tanda |, dipisah koma.</div>
+          <button class="btn ghost" id="mCatSave" style="margin-top:12px;box-shadow:none">Simpan Katalog</button>
+        </div>
+      </div>
+      <div class="card"><div class="sec"><h3>Rekap Menu</h3><small id="rSub"></small></div>
+        <div class="tools" style="margin:0 0 6px"><button class="btn" id="rPdf">Unduh PDF Hari Ini</button><button class="btn ghost" id="rCopy" style="box-shadow:none">Salin Rekap</button></div>
+        <div id="rBody"></div>
+      </div>
+    </div>
+  </div>
+</div></div>
+
+<footer><div class="wrap"><b>Jhonnia Resto</b> · Reservasi Buka Puasa Ramadhan 2027<br>Admin WhatsApp: <b>0822-6927-3541</b><br><a href="#" class="adm" id="adminLink">Admin</a></div></footer>
+<div class="modal" id="pinModal"><div class="mb"><h2 style="font-size:22px">Akses Admin</h2><p class="sub" style="margin-bottom:14px">Masukkan PIN admin.</p><input id="pin" type="password" inputmode="numeric" autocomplete="off" placeholder="PIN" style="text-align:center;font-size:20px;letter-spacing:.3em;margin-bottom:12px"><button class="btn" id="pinGo" style="width:100%">Masuk</button><button class="btn ghost" id="pinNo" style="width:100%;margin-top:10px;box-shadow:none">Batal</button></div></div>
+
+<div class="modal" id="okModal"><div class="mb">
+  <div class="ok">✓</div><h2 style="font-size:24px">Reservasi Tercatat!</h2>
+  <p class="sub" id="okText" style="margin-bottom:18px"></p>
+  <a class="btn" id="waGo" target="_blank" rel="noopener" style="width:100%">Lanjut ke WhatsApp Admin</a>
+  <button class="btn ghost" id="okClose" style="width:100%;margin-top:10px;box-shadow:none">Tutup</button>
+</div></div>
+<div class="modal" id="delModal"><div class="mb"><h2 style="font-size:22px">Hapus reservasi?</h2><p class="sub" id="delText"></p>
+  <button class="btn" id="delYes" style="width:100%;background:var(--bad)">Ya, Hapus</button><button class="btn ghost" id="delNo" style="width:100%;margin-top:10px;box-shadow:none">Batal</button></div></div>
+<div class="modal" id="wiModal"><div class="mb" style="text-align:left"><h2 style="font-size:22px;text-align:center">Booking On the Spot</h2><p class="sub" id="wiDateTxt" style="text-align:center;margin-bottom:16px"></p>
+  <div class="fg"><label for="wName">Nama tamu</label><input id="wName" placeholder="Opsional"></div>
+  <div class="row"><div class="fg"><label for="wGuests">Jumlah tamu</label><input id="wGuests" type="number" min="1" max="92" value="4" inputmode="numeric"></div><div class="fg"><label for="wArea">Area</label><select id="wArea"></select></div></div>
+  <div class="fg" id="wUnitBox"></div>
+  <div class="fg"><label for="wNote">Catatan</label><input id="wNote" placeholder="Opsional"></div>
+  <button class="btn" id="wiSave" style="width:100%">Simpan Booking</button><button class="btn ghost" id="wiNo" style="width:100%;margin-top:10px;box-shadow:none">Batal</button></div></div>
+<div id="toast"></div>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script>
+(function(){
+// ISI DATA FIREBASE ANDA DI SINI (lihat PANDUAN-ONLINE.md). Jika kosong, web berjalan dalam mode lokal.
+const FIREBASE_CONFIG={apiKey:"AIzaSyBtznqMyj5o40ugK9o7zvGWLKEtowFaslQ",authDomain:"jhonnia-8be67.firebaseapp.com",databaseURL:"https://jhonnia-8be67-default-rtdb.asia-southeast1.firebasedatabase.app",projectId:"jhonnia-8be67",appId:"1:630164124371:web:ed068fb3f44bca6f021a26"};
+const ADMIN_EMAIL="admin@jhonniaresto.com";
+let mode="local";
+const WA="6282269273541",DPP=20000,T1=23,SPT=4;
+const AREAS={
+ l1:{n:"Meja Lantai 1",d:"23 meja · 92 kursi. Meja digabung otomatis, posisi diatur tim kami saat hari-H."},
+ room:{n:"Room",d:"Room 1 sampai Room Super VIP, masing-masing ada batas minimal dan maksimal tamu.",u:[["r1","Room 1",8,12],["r2","Room 2",8,12],["r3","Room 3",5,10],["r4","Room 4",8,12],["r5","Room 5",8,12],["r6","Room 6",8,15],["rsv","Room Super VIP",12,20]]},
+ sofa:{n:"Sofa Lantai 2",d:"Sofa Lantai 2 A (maks 8 orang) dan B (maks 4 orang). Bisa digabung, total maks 12 orang.",u:[["sfa","Sofa Lantai 2 A",1,8],["sfb","Sofa Lantai 2 B",1,4],["sfab","Sofa Lantai 2 A + B (digabung)",9,12]]},
+ depan:{n:"Depan Room",d:"Meja dan sofa terpisah, tidak bisa digabung. Maks 4 orang per tempat.",u:[["dr2","Meja Depan Room 2",1,4],["dr4","Meja Depan Room 4",1,4],["dr5","Sofa Depan Room 5",1,4],["dr6","Sofa Depan Room 6",1,4]]}
+};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const rp=n=>"Rp "+(Number(n)||0).toLocaleString("id-ID");
+const unitName={};Object.values(AREAS).forEach(a=>(a.u||[]).forEach(u=>unitName[u[0]]=u));
+let toastT;function toast(m){const t=$("toast");t.textContent=m;t.classList.add("on");clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove("on"),3000)}
+
+// Tanggal Ramadhan 2027
+const DATES=[];{const dn=["Minggu","Senin","Selasa","Rabu","Kamis","Jumat","Sabtu"],mn=["Januari","Februari","Maret","April","Mei","Juni","Juli","Agustus","September","Oktober","November","Desember"];
+for(let i=0;i<30;i++){const d=new Date(2027,1,8+i);const iso=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");DATES.push({iso,label:`${dn[d.getDay()]}, ${d.getDate()} ${mn[d.getMonth()]} 2027 (${i+1} Ramadhan)`})}}
+const dl=iso=>(DATES.find(d=>d.iso===iso)||{label:iso}).label;
+
+// ===== Data layer: db bersama (jika tersedia) + cadangan lokal =====
+let db=null,isAdmin=false,adminSub=null,S={},B=[],LS="jhonnia27";
+function loadLocal(){try{B=JSON.parse(localStorage.getItem(LS)||"[]")||[]}catch(e){B=[]}rebuildS()}
+function saveLocal(){if(mode==="fb"&&isAdmin)return;try{localStorage.setItem(LS,JSON.stringify(B))}catch(e){}}
+const T1FRESH=()=>Array(T1).fill(4);
+// Alokasi kursi Lantai 1: t = sisa kursi tiap meja (0-4)
+function alloc(t,g){t=t.slice();const n=Math.floor(g/4),r=g%4;
+ for(let i=0;i<n;i++){const k=t.indexOf(4);if(k<0)return null;t[k]=0}
+ const pick=(...fr)=>{for(const x of fr){const k=t.indexOf(x);if(k>=0)return k}return -1};
+ if(r===1){const k=pick(1,2,4,3);if(k<0)return null;t[k]-=1}
+ else if(r===2){const k=pick(2,4,3);if(k<0)return null;t[k]=t[k]===3?1:0}
+ else if(r===3){const k=pick(3,4);if(k<0)return null;t[k]=t[k]===3?0:1}
+ return t}
+function planText(g,t){const n=Math.floor(g/4),r=g%4,mj=k=>k>1?k+" meja digabung":"1 meja";
+ if(r===0)return mj(n);if(r===1)return mj(n)+" + 1 kursi tambahan";if(r===2)return mj(n+1);
+ return t.includes(3)?(n?mj(n)+" + ":"")+"mengisi 1 meja yang tersisa 3 kursi":mj(n+1)+" (sisa 1 kursi)"}
+function slotOf(iso){const s=S[iso]||{};return{t1:Array.isArray(s.t1)&&s.t1.length===T1?s.t1:T1FRESH(),units:new Set(s.units||[])}}
+function avail(iso){const s=slotOf(iso);return{t1:s.t1,seats:s.t1.reduce((a,b)=>a+b,0),used:s.units}}
+const isTaken=(u,av)=>u[0]==="sfab"?(av.used.has("sfa")||av.used.has("sfb")):av.used.has(u[0]);
+function replay(list){const s={t1:T1FRESH(),units:[]};list.slice().sort((a,b)=>a.ts-b.ts).forEach(b=>{if(b.area===AREAS.l1.n){const r=alloc(s.t1,b.guests);if(r)s.t1=r}else s.units=s.units.concat(b.units||[])});return s}
+function rebuildDate(iso){S[iso]=replay(B.filter(b=>b.date===iso))}
+function rebuildS(){S={};[...new Set(B.map(b=>b.date))].forEach(rebuildDate)}
+async function pushSlot(iso){const s=S[iso];await db.doc("slots/"+iso).set({t1:s.t1,units:s.units})}
+// true = berhasil, false = bentrok/penuh, null = gagal koneksi
+async function commitSlot(iso,g,isL1,units){
+ const av=avail(iso);let nx;
+ if(isL1){const r=g>=3?alloc(av.t1,g):null;nx=r&&{t1:r,units:[...av.used]}}
+ else nx=units.some(u=>av.used.has(u))?null:{t1:av.t1.slice(),units:[...av.used].concat(units)};
+ if(db&&db.txn){let ok;try{ok=await db.txn("slots/"+iso,cur=>{const c=cur||{},t1=Array.isArray(c.t1)&&c.t1.length===T1?c.t1.slice():T1FRESH(),used=c.units||[];
+   if(isL1){const r=g>=3?alloc(t1,g):null;if(!r)return;return{t1:r,units:used}}
+   if(units.some(u=>used.includes(u)))return;return{t1,units:used.concat(units)}})}catch(e){return null}
+  if(ok===true)S[iso]=nx||S[iso];return ok}
+ if(!nx)return false;S[iso]=nx;if(db)try{await pushSlot(iso)}catch(e){}return true}
+async function saveFile(name,blob){
+ if(typeof claude!=="undefined"){try{const dd=await claude.use("downloads");if(dd){await dd.save({filename:name,data:blob});return}}catch(e){if(e&&e.code==="declined")return}}
+ try{const u=URL.createObjectURL(blob),l=document.createElement("a");l.href=u;l.download=name;document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),1500)}catch(e){toast("Unduhan gagal")}}
+function setSync(){const e=$("syncState");e.className="pill "+(mode==="local"?"n":"y");e.textContent=mode==="fb"?"Online · realtime":mode==="claude"?"Tersinkron (claude.ai)":"Mode lokal · belum terhubung ke server"}
+
+// ===== Form =====
+const f={area:"l1",units:new Set()};
+const fits=(u,g)=>g>=u[2]&&g<=u[3];
+function guests(){return Math.max(1,Math.min(92,parseInt($("guests").value,10)||1))}
+function areaState(k,g,iso){const a=AREAS[k],av=avail(iso);
+ if(!a.u){if(g<3)return"hide";return alloc(av.t1,g)?"ok":"full"}
+ const fit=a.u.filter(u=>fits(u,g));if(!fit.length)return"hide";
+ return fit.some(u=>!isTaken(u,av))?"ok":"full"}
+function renderAreas(){
+ const g=guests(),iso=$("date").value,list=Object.keys(AREAS).filter(k=>areaState(k,g,iso)!=="hide");
+ if(!list.includes(f.area)||areaState(f.area,g,iso)==="full"){const ok=list.find(k=>areaState(k,g,iso)==="ok");const nx=ok||(list.includes(f.area)?f.area:list[0]);if(nx!==f.area){f.area=nx;f.units=new Set()}}
+ $("areas").innerHTML=list.map(k=>{const a=AREAS[k],st=areaState(k,g,iso);return`<button type="button" class="area ${f.area===k?"on":""}" data-k="${k}" ${st==="full"?"disabled":""}><b>${a.n}</b><small>${a.d}</small><span class="tag">${st==="full"?"Penuh di tanggal ini":a.u?"Anda pilih tempatnya":"Diatur otomatis"}</span></button>`}).join("");
+ renderDetail();renderSummary();
+}
+function renderDetail(){
+ const a=AREAS[f.area],iso=$("date").value,av=avail(iso),g=guests(),el=$("areaDetail");
+ const hint=`<div class="hint" style="margin-top:12px">${g<=2?"Untuk 1–2 tamu, kami arahkan ke Depan Room (Meja Lantai 1 mulai dari 3 tamu).":`Pilihan otomatis menyesuaikan ${g} tamu: hanya area dan tempat yang muat yang ditampilkan.`}</div>`;
+ if(!a.u){const nt=alloc(av.t1,g);
+  el.innerHTML=hint+(nt?`<div class="note">✓ Meja Lantai 1 berkapasitas 4 orang per meja, jadi meja akan digabung otomatis. Untuk <b>${g} tamu</b>: ${planText(g,av.t1)}. Sisa kursi tanggal ini ${av.seats} dari 92. Posisi meja diatur tim kami saat hari-H.</div>`:`<div class="note warn">Kursi Lantai 1 tidak cukup untuk ${g} tamu pada tanggal ini (sisa ${av.seats} kursi). Coba tanggal lain.</div>`);return}
+ [...f.units].forEach(id=>{if(isTaken(unitName[id],av)||!fits(unitName[id],g))f.units.delete(id)});
+ const fit=a.u.filter(u=>fits(u,g));
+ el.innerHTML=hint+`<div class="units">${fit.map(u=>{const taken=isTaken(u,av);return`<button type="button" class="unit ${f.units.has(u[0])?"on":""}" data-u="${u[0]}" ${taken?"disabled":""}><b>${u[1]}</b><small>${taken?"Sudah dipesan":(u[2]>1?u[2]+"–"+u[3]:"Maks "+u[3])+" orang"}</small></button>`}).join("")}</div>
+ <div class="note">${f.units.size?`✓ Terpilih: ${[...f.units].map(i=>unitName[i][1]).join(", ")} (cukup untuk ${g} tamu).`:"Ketuk salah satu tempat di atas untuk memilih."}</div>`;
+}
+function renderSummary(){
+ const g=guests(),a=AREAS[f.area],iso=$("date").value;
+ const place=a.u?(f.units.size?[...f.units].map(i=>unitName[i][1]).join(", "):"Belum dipilih"):planText(g,avail(iso).t1);
+ $("summary").innerHTML=[["Tanggal",dl(iso)],["Tamu",g+" orang"],["Area",a.n],["Tempat",place]].map(r=>`<div class="li"><span>${r[0]}</span><b>${esc(r[1])}</b></div>`).join("");
+ $("dpv").textContent=rp(g*DPP);
+}
+function refreshForm(){renderAreas()}
+$("areas").addEventListener("click",e=>{const b=e.target.closest("[data-k]");if(!b||b.disabled)return;f.area=b.dataset.k;f.units=new Set();renderAreas()});
+$("areaDetail").addEventListener("click",e=>{const b=e.target.closest("[data-u]");if(!b||b.disabled)return;const id=b.dataset.u;f.units=f.units.has(id)?new Set():new Set([id]);renderDetail();renderSummary()});
+$("date").addEventListener("change",refreshForm);$("guests").addEventListener("input",refreshForm);
+$("minus").onclick=()=>{$("guests").value=Math.max(1,guests()-1);refreshForm()};
+$("plus").onclick=()=>{$("guests").value=Math.min(92,guests()+1);refreshForm()};
+
+$("submit").addEventListener("click",async()=>{
+ const name=$("name").value.trim(),phone=$("phone").value.replace(/\D/g,""),iso=$("date").value,g=guests(),a=AREAS[f.area];
+ if(name.length<2){toast("Isi nama pemesan dulu ya");$("name").focus();return}
+ if(phone.length<9){toast("Nomor WhatsApp belum benar");$("phone").focus();return}
+ const av=avail(iso);let newT=null,units=[],place="";
+ if(!a.u){newT=g>=3?alloc(av.t1,g):null;if(!newT){toast("Kursi Lantai 1 tidak cukup, pilih tanggal/area lain");return}place="Lantai 1: "+planText(g,av.t1)}
+ else{const sel=[...f.units][0];if(!sel){toast("Pilih tempat di "+a.n+" dulu");return}if(!fits(unitName[sel],g)){toast("Tempat terpilih belum sesuai untuk "+g+" tamu");return}if(isTaken(unitName[sel],av)){toast("Tempat baru saja dipesan orang lain");refreshForm();return}units=sel==="sfab"?["sfa","sfb"]:[sel];place=unitName[sel][1]}
+ if(!$("agree").checked){toast("Centang persetujuan ketentuan dulu");return}
+ const wd=phone.startsWith("0")?"62"+phone.slice(1):phone.startsWith("8")?"62"+phone:phone;
+ const rec={id:"b"+Date.now().toString(36)+Math.random().toString(36).slice(2,5),date:iso,name,phone:wd,guests:g,area:a.n,units,place,notes:$("notes").value.trim(),dp:false,minDp:g*DPP,ts:Date.now()};
+ $("submit").disabled=true;
+ try{
+  const ok=await commitSlot(iso,g,!a.u,units);
+  if(ok===false){toast("Tempat baru saja dipesan orang lain, silakan pilih ulang");$("submit").disabled=false;refreshForm();return}
+  if(ok===null){toast("Koneksi bermasalah, coba lagi");$("submit").disabled=false;return}
+  B.push(rec);saveLocal();
+  if(db)await db.doc("bookings/"+rec.id).set(rec);
+ }catch(err){toast("Gagal menyimpan ke server. Lanjutkan ke WhatsApp admin.")}
+ const msg=`Halo Admin Jhonnia Resto, saya ingin reservasi buka puasa:\n\n*Nama:* ${name}\n*Tanggal:* ${dl(iso)}\n*Jumlah tamu:* ${g} orang\n*Area:* ${a.n}\n*Tempat:* ${rec.place}\n*Min. DP 50%:* ${rp(rec.minDp)}\n*Catatan:* ${rec.notes||"-"}\n\nMohon kirim daftar menu dan info pembayaran DP. Saya paham reservasi bersifat no-cancel. Terima kasih.`;
+ $("waGo").href="https://wa.me/"+WA+"?text="+encodeURIComponent(msg);
+ $("okText").textContent=`${name}, reservasi ${g} orang (${rec.place}) pada ${dl(iso)} sudah tercatat. Satu langkah lagi: pilih menu dan DP lewat WhatsApp.`;
+ $("okModal").classList.add("on");$("submit").disabled=false;
+ f.units=new Set();$("agree").checked=false;renderAreas();renderAvail();renderAdmin();
+});
+$("okClose").onclick=()=>$("okModal").classList.remove("on");
+
+// ===== Ketersediaan =====
+function renderAvail(){
+ const iso=$("cdate").value,av=avail(iso);
+ const cnt=k=>AREAS[k].u.filter(u=>u[0]!=="sfab"&&!av.used.has(u[0])).length,full=av.t1.filter(x=>x===4).length;
+ $("avGrid").innerHTML=[["Meja Lantai 1",av.seats+" kursi"],["Room",cnt("room")+" / 7"],["Sofa Lantai 2",cnt("sofa")+" / 2"],["Depan Room",cnt("depan")+" / 4"]].map(r=>`<div class="cell"><small style="color:var(--mut);font-weight:600">${r[0]}</small><br><b>${r[1]}</b><br><small style="color:var(--mut)">tersedia</small></div>`).join("");
+ $("f1bar").style.width=(av.seats/(T1*SPT)*100)+"%";$("f1txt").textContent=`${av.seats} dari ${T1*SPT} kursi tersedia (${full} meja masih kosong utuh)`;
+ refreshForm();
+}
+$("cdate").addEventListener("change",renderAvail);
+
+// ===== Admin (hanya pemilik) =====
+let pendDel=null;
+const sumDp=a=>a.reduce((x,b)=>x+b.minDp,0);
+function stOk(b){const v=$("aStatus").value;return !v||(v==="nodp"?!b.dp:v==="nomenu"?!b.menu:v==="noarr"?!b.arrived:b.dp&&(b.dpMethod||"Cash")===v)}
+function filtered(){const fd=$("aFilter").value,q=$("aSearch").value.toLowerCase();return B.filter(b=>(fd==="ALL"||b.date===fd)&&(!q||(b.name+b.phone).toLowerCase().includes(q))&&stOk(b)).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:a.ts-b.ts)}
+function renderAdmin(){
+ if(!isAdmin)return;const l=filtered();
+ const tg=l.reduce((s,b)=>s+b.guests,0),paid=l.filter(b=>b.dp).length,dpT=l.reduce((s,b)=>s+b.minDp,0);
+ $("aStats").innerHTML=[["Reservasi",l.length],["Total tamu",tg],["Estimasi DP",rp(dpT)],["DP masuk",rp(sumDp(l.filter(b=>b.dp)))],["DP Cash",rp(sumDp(l.filter(b=>b.dp&&(b.dpMethod||"Cash")==="Cash")))],["DP QRIS",rp(sumDp(l.filter(b=>b.dp&&b.dpMethod==="QRIS")))],["Belum DP",l.length-paid],["Menu sudah dipilih",l.filter(b=>b.menu).length+" / "+l.length],["Sudah datang",l.filter(b=>b.arrived).length+" / "+l.length]].map(r=>`<div class="cell"><small style="color:var(--mut);font-weight:600">${r[0]}</small><br><b>${r[1]}</b></div>`).join("");
+ $("aEmpty").textContent=l.length?"":"Belum ada reservasi.";
+ $("aBody").innerHTML=l.map(b=>`<tr><td><b>${esc(b.date.split("-").reverse().join("/"))}</b></td><td>${esc(b.name)}<br><small style="color:var(--mut)">${b.phone?"+"+esc(b.phone):"-"}</small>${b.notes?`<br><small>Catatan: ${esc(b.notes)}</small>`:""}</td><td>${b.guests}</td><td>${esc(b.area)}<br><small style="color:var(--mut)">${esc(b.place)}</small></td><td>${rp(b.minDp)}</td><td><select class="mini ${b.dp?"ok":"no"}" data-dp="${esc(b.id)}"><option value="" ${b.dp?"":"selected"}>Belum DP</option><option value="Cash" ${b.dp&&(b.dpMethod||"Cash")==="Cash"?"selected":""}>DP Lunas · Cash</option><option value="QRIS" ${b.dp&&b.dpMethod==="QRIS"?"selected":""}>DP Lunas · QRIS</option></select></td><td><select class="mini ${b.menu?"ok":"no"}" data-mn="${esc(b.id)}"><option value="0" ${b.menu?"":"selected"}>Belum pilih menu</option><option value="1" ${b.menu?"selected":""}>Menu sudah dipilih</option></select></td><td><button class="ib" data-ar="${esc(b.id)}"><span class="pill ${b.arrived?"y":"n"}">${b.arrived?"Sudah datang":"Belum datang"}</span></button></td><td style="min-width:260px;line-height:2.3">${b.phone?`<a class="ib" target="_blank" rel="noopener" href="https://wa.me/${esc(b.phone)}?text=${encodeURIComponent("Halo Kak "+b.name+", kami Admin Jhonnia Resto. Mohon konfirmasi ulang reservasi buka puasa Kakak:\n- Tanggal: "+dl(b.date)+"\n- Jumlah tamu: "+b.guests+" orang\n- Tempat: "+b.place+"\n- DP minimal 50%: "+rp(b.minDp)+" (Cash/QRIS)\n\nMohon dikonfirmasi apakah tanggalnya sudah sesuai dan info pembayaran DP-nya. Untuk menunya, Kakak mau pesan menu apa saja? Terima kasih.")}">WA Konfirmasi</a> <a class="ib" target="_blank" rel="noopener" href="https://wa.me/${esc(b.phone)}?text=${encodeURIComponent("Halo Kak "+b.name+", mengingatkan reservasi buka puasa di Jhonnia Resto pada "+dl(b.date)+" untuk "+b.guests+" orang ("+b.place+"). Status DP: "+(b.dp?"sudah ("+(b.dpMethod||"Cash")+")":"belum, mohon DP minimal "+rp(b.minDp))+". Status menu: "+(b.menu?"sudah dipilih":"belum dipilih")+". Mohon konfirmasi kehadiran ya. Terima kasih.")}">Pengingat</a>`:""} <button class="ib d" data-d="${esc(b.id)}">Hapus</button></td></tr>`).join("");
+ renderDenah();renderMenu();
+}
+$("aBody").addEventListener("click",async e=>{
+ if(!isAdmin)return;const t=e.target.closest("[data-t]"),d=e.target.closest("[data-d]");
+ if(t){const b=B.find(x=>x.id===t.dataset.t);if(!b)return;b.dp=!b.dp;saveLocal();if(db)try{await db.doc("bookings/"+b.id).update({dp:b.dp})}catch(x){toast("Gagal menyinkronkan")}renderAdmin()}
+ if(d){const b=B.find(x=>x.id===d.dataset.d);if(!b)return;pendDel=b;$("delText").textContent=`Reservasi ${b.name} (${b.guests} orang, ${b.place}) akan dihapus dan tempatnya tersedia kembali.`;$("delModal").classList.add("on")}
+});
+$("delNo").onclick=()=>{pendDel=null;$("delModal").classList.remove("on")};
+$("delYes").onclick=async()=>{
+ if(!pendDel||!isAdmin)return;const b=pendDel;pendDel=null;$("delModal").classList.remove("on");
+ B=B.filter(x=>x.id!==b.id);saveLocal();
+ const iso=b.date;rebuildDate(iso);
+ if(db)try{await db.doc("bookings/"+b.id).delete();await pushSlot(iso)}catch(x){toast("Gagal menyinkronkan")}
+ renderAdmin();renderAvail();toast("Reservasi dihapus")};
+$("aFilter").addEventListener("change",renderAdmin);$("aStatus").addEventListener("change",renderAdmin);$("aSearch").addEventListener("input",renderAdmin);
+$("csv").onclick=async()=>{
+ const l=filtered();if(!l.length){toast("Belum ada data untuk diunduh");return}
+ const q=v=>'"'+String(v==null?"":v).replace(/"/g,'""')+'"';
+ const rows=[["No","Tanggal","Nama","WhatsApp","Tamu","Area","Tempat","Min DP","Status DP","Metode DP","Menu","Kehadiran","Pesanan Menu","Catatan"]].concat(l.map((b,i)=>[i+1,b.date,b.name,"+"+b.phone,b.guests,b.area,b.place,b.minDp,b.dp?"DP Lunas":"Belum DP",b.dp?(b.dpMethod||"Cash"):"-",b.menu?"Sudah dipilih":"Belum",b.arrived?"Sudah datang":"Belum datang",b.orders&&b.orders.length?b.orders.map(o=>o.qty+"x "+o.item).join("; "):"-",b.notes||"-"]));
+ const data="\ufeff"+rows.map(r=>r.map(q).join(",")).join("\n");
+ await saveFile("Reservasi_Jhonnia_Resto_Ramadhan_2027.csv",new Blob([data],{type:"text/csv;charset=utf-8"}))};
+function dayState(iso){const list=B.filter(b=>b.date===iso).sort((a,b)=>a.ts-b.ts);let t=T1FRESH();const own=Array.from({length:T1},()=>[]),uo={};
+ list.forEach(b=>{if(b.area===AREAS.l1.n){const r=alloc(t,b.guests);if(r){r.forEach((v,i)=>{if(v!==t[i])own[i].push(b)});t=r}}else(b.units||[]).forEach(u=>uo[u]=b)});
+ return{t,own,uo,list}}
+function renderDenah(){
+ if(!isAdmin)return;const iso=$("dDate").value;if(!iso)return;
+ const st=dayState(iso),nm=$("showNames").checked,free4=st.t.filter(x=>x===4).length,part=st.t.filter(x=>x>0&&x<4).length,seats=st.t.reduce((a,b)=>a+b,0);
+ const real=k=>AREAS[k].u.filter(u=>u[0]!=="sfab"),left=k=>real(k).filter(u=>!st.uo[u[0]]).length;
+ $("dStats").innerHTML=[["Meja kosong utuh",free4+" / "+T1],["Meja terisi sebagian",part],["Kursi tersisa Lantai 1",seats+" / "+T1*SPT],["Room tersedia",left("room")+" / 7"],["Sofa Lantai 2",left("sofa")+" / 2"],["Depan Room",left("depan")+" / 4"],["Reservasi hari ini",st.list.length],["Total tamu",st.list.reduce((a,b)=>a+b.guests,0)]].map(r=>`<div class="cell"><small style="color:var(--mut);font-weight:600">${r[0]}</small><br><b>${r[1]}</b></div>`).join("");
+ $("t1grid").innerHTML=st.t.map((f,i)=>{const c=f===4?"free":f===0?"full":"part",used=4-f;
+  const who=nm&&st.own[i].length?`<small>${st.own[i].map(b=>esc(String(b.name).split(" ")[0])+" ("+b.guests+")").join(", ")}</small>`:"";
+  return`<div class="tbl ${c}"><b>Meja ${i+1}</b><div class="dots">${[0,1,2,3].map(k=>`<i class="${k<used?"o":""}"></i>`).join("")}</div><span>${f===4?"Kosong":f===0?"Terisi penuh":"Sisa "+f+" kursi"}</span>${who}</div>`}).join("");
+ const card=u=>{const b=st.uo[u[0]];return`<div class="tbl ${b?"full":"free"}"><b>${esc(u[1])}</b><span>${b?"Sudah dibooking":"Kosong"}</span><small>${u[2]>1?u[2]+"–"+u[3]:"Maks "+u[3]} orang${b?" · "+b.guests+" tamu":""}</small>${b&&nm?`<small>${esc(b.name)}</small>`:""}</div>`};
+ $("dRoom").innerHTML=real("room").map(card).join("");$("dSofa").innerHTML=real("sofa").map(card).join("");$("dDepan").innerHTML=real("depan").map(card).join("");
+ $("gSub").textContent=st.list.length+" reservasi";
+ $("gList").innerHTML=!st.list.length?'<div class="hint">Belum ada reservasi di tanggal ini.</div>':!nm?'<div class="hint">Nyalakan "Tampilkan nama pemesan" untuk melihat daftar tamu.</div>':st.list.map(b=>`<div class="li"><span><b style="color:var(--ink);text-align:left">${esc(b.name)}</b> · ${b.guests} orang<br><small>${esc(b.place)}</small><br><span class="pill ${b.dp?"y":"n"}">${b.dp?"DP "+esc(b.dpMethod||"Cash"):"Belum DP"}</span> <span class="pill ${b.menu?"y":"n"}">${b.menu?"Menu sudah":"Menu belum"}</span></span><button class="ib" data-ar="${esc(b.id)}">${b.arrived?"Sudah datang":"Check-in"}</button></div>`).join("");
+}
+$("dDate").addEventListener("change",renderDenah);$("showNames").addEventListener("change",renderDenah);
+document.querySelectorAll("#aTabs button").forEach(b=>b.onclick=()=>{document.querySelectorAll("#aTabs button").forEach(x=>x.classList.toggle("on",x===b));$("pDenah").classList.toggle("hid",b.dataset.at!=="denah");$("pDaftar").classList.toggle("hid",b.dataset.at!=="daftar");$("pMenu").classList.toggle("hid",b.dataset.at!=="menu")});
+$("fsBtn").onclick=()=>{const r=document.fullscreenElement?document.exitFullscreen():$("adminView").requestFullscreen();if(r&&r.catch)r.catch(()=>toast("Layar penuh tidak didukung di sini"))};
+// Booking on the spot
+const wG=()=>Math.max(1,Math.min(92,parseInt($("wGuests").value,10)||1));
+function wiRefresh(){const iso=$("dDate").value,g=wG(),av=avail(iso),cur=$("wArea").value,ks=Object.keys(AREAS).filter(k=>areaState(k,g,iso)==="ok");
+ $("wArea").innerHTML=ks.map(k=>`<option value="${k}">${AREAS[k].n}</option>`).join("")||'<option value="">Tidak ada tempat yang cocok</option>';
+ if(ks.includes(cur))$("wArea").value=cur;
+ const a=AREAS[$("wArea").value];
+ if(!a){$("wUnitBox").innerHTML="";return}
+ if(!a.u){$("wUnitBox").innerHTML=`<div class="note" style="margin-top:0">Meja Lantai 1: ${planText(g,av.t1)}. Posisi meja diatur otomatis.</div>`;return}
+ $("wUnitBox").innerHTML=`<label for="wUnit">Tempat</label><select id="wUnit">${a.u.filter(u=>fits(u,g)&&!isTaken(u,av)).map(u=>`<option value="${u[0]}">${u[1]}</option>`).join("")}</select>`}
+$("wiBtn").onclick=()=>{$("wiDateTxt").textContent=dl($("dDate").value);$("wName").value="";$("wNote").value="";wiRefresh();$("wiModal").classList.add("on")};
+$("wGuests").addEventListener("input",wiRefresh);$("wArea").addEventListener("change",wiRefresh);$("wiNo").onclick=()=>$("wiModal").classList.remove("on");
+$("wiSave").onclick=async()=>{
+ if(!isAdmin)return;const iso=$("dDate").value,g=wG(),k=$("wArea").value,a=AREAS[k];
+ if(!a){toast("Tidak ada tempat yang cocok untuk "+g+" tamu");return}
+ const av=avail(iso);let newT=null,units=[],place="";
+ if(!a.u){newT=g>=3?alloc(av.t1,g):null;if(!newT){toast("Kursi Lantai 1 tidak cukup");return}place="Lantai 1: "+planText(g,av.t1)}
+ else{const sel=$("wUnit")&&$("wUnit").value;if(!sel){toast("Pilih tempat dulu");return}const u=unitName[sel];if(!fits(u,g)||isTaken(u,av)){toast("Tempat tidak tersedia");wiRefresh();return}units=sel==="sfab"?["sfa","sfb"]:[sel];place=u[1]}
+ const rec={id:"b"+Date.now().toString(36)+Math.random().toString(36).slice(2,5),date:iso,name:$("wName").value.trim()||"Tamu On the Spot",phone:"",guests:g,area:a.n,units,place,notes:$("wNote").value.trim()||"Booking on the spot",dp:false,minDp:g*DPP,ts:Date.now()};
+ let ok;try{ok=await commitSlot(iso,g,!a.u,units)}catch(e){ok=null}
+ if(ok!==true){toast(ok===false?"Tempat baru saja terisi, pilih ulang":"Koneksi bermasalah, coba lagi");wiRefresh();return}
+ B.push(rec);saveLocal();
+ if(db)try{await db.doc("bookings/"+rec.id).set(rec)}catch(e){toast("Gagal menyinkronkan")}
+ $("wiModal").classList.remove("on");renderAdmin();renderAvail();toast("Booking on the spot tersimpan")};
+async function upd(id,patch){const b=B.find(x=>x.id===id);if(!b)return;Object.assign(b,patch);saveLocal();if(db)try{await db.doc("bookings/"+id).update(patch)}catch(e){toast("Gagal menyinkronkan")}renderAdmin()}
+$("aBody").addEventListener("change",e=>{if(!isAdmin)return;const d=e.target.closest("[data-dp]"),m=e.target.closest("[data-mn]");
+ if(d)upd(d.dataset.dp,{dp:d.value!=="",dpMethod:d.value});if(m)upd(m.dataset.mn,{menu:m.value==="1"})});
+$("adminView").addEventListener("click",e=>{const a=e.target.closest("[data-ar]");if(!a||!isAdmin)return;const b=B.find(x=>x.id===a.dataset.ar);if(b)upd(b.id,{arrived:!b.arrived})});
+$("rcBtn").onclick=()=>{const iso=$("dDate").value,st=dayState(iso),L=st.list,n=L.length,c=k=>L.filter(b=>b.dp&&(b.dpMethod||"Cash")===k).length;
+ const real=k=>AREAS[k].u.filter(u=>u[0]!=="sfab"),left=k=>real(k).filter(u=>!st.uo[u[0]]).length;
+ const txt=`Rekap ${dl(iso)}\nReservasi: ${n} (${L.reduce((a,b)=>a+b.guests,0)} tamu)\nDP lunas: ${L.filter(b=>b.dp).length}/${n} (Cash ${c("Cash")}, QRIS ${c("QRIS")})\nMenu sudah dipilih: ${L.filter(b=>b.menu).length}/${n}\nSudah datang: ${L.filter(b=>b.arrived).length}/${n}\nLantai 1: ${st.t.reduce((a,b)=>a+b,0)} kursi tersisa, ${st.t.filter(x=>x===4).length} meja kosong utuh\nRoom tersedia ${left("room")}/7, Sofa Lantai 2 ${left("sofa")}/2, Depan Room ${left("depan")}/4`;
+ const ta=document.createElement("textarea");ta.value=txt;ta.style.cssText="position:fixed;opacity:0";document.body.appendChild(ta);ta.select();let ok=false;try{ok=document.execCommand("copy")}catch(x){}ta.remove();
+ if(!ok&&navigator.clipboard)navigator.clipboard.writeText(txt).then(()=>toast("Rekap disalin"),()=>toast("Gagal menyalin"));else toast(ok?"Rekap disalin, tinggal tempel di WhatsApp":"Gagal menyalin")};
+//#parse-start
+const DEFCAT="# Makanan\nNasi Goreng Ayam | nasgor ayam\nNasi Goreng Seafood | nasgor seafood\nAyam Geprek Jogja | geprek jogja, ayam geprek\n# Minuman\nMineral Botol | air mineral, aqua\nTeh Es | es teh, teh dingin\nEs Teller | es teler";
+let CATTXT=DEFCAT;try{CATTXT=localStorage.getItem(LS+"cat")||DEFCAT}catch(e){}
+const norm=x=>String(x).toLowerCase().replace(/[^a-z0-9\s]/g," ").replace(/\s+/g," ").trim();
+const STOP=new Set(["x","dan","yg","yang","porsi","pcs","buah"]);
+const toks=x=>norm(x).split(" ").filter(w=>w&&!STOP.has(w));
+function parseCat(t){let cat="Makanan";const out=[];String(t).split("\n").forEach(l=>{l=l.trim();if(!l)return;const m=l.match(/^#\s*(.+)$/);if(m){cat=m[1].trim();return}const pr=l.split("|"),name=pr[0].trim();if(name)out.push({cat,name,al:(pr[1]||"").split(",").map(z=>z.trim()).filter(Boolean)})});return out}
+let CAT=parseCat(CATTXT);
+function matchItem(raw){const T=toks(raw);if(!T.length)return -1;const ts=new Set(T),nr=norm(raw);let best=-1,bs=0;
+ CAT.forEach((c,i)=>{[c.name,...c.al].forEach(n=>{const N=toks(n);if(!N.length)return;const inter=N.filter(w=>ts.has(w)).length,j=inter/new Set([...T,...N]).size,sc=Math.max(j,nr.includes(norm(n))?0.8:0);if(sc>bs){bs=sc;best=i}})});
+ return bs>=0.5?best:-1}
+function parseOrder(text){const out=[];
+ String(text).split(/[\n,;]+/).forEach(line=>{let l=line.trim();if(!l)return;l=l.replace(/^\s*(\d+[.)]|[-•*]+)\s*/,"");if(!l)return;
+  let q=1,nm=l,m;
+  if(m=l.match(/^(\d+)\s*(?:x|×|porsi|pcs|gelas|botol|buah)?\s+(.+)$/i)){q=+m[1];nm=m[2]}
+  else if(m=l.match(/^(.+?)\s*[:=\-]?\s*(?:x|×)?\s*(\d+)\s*(?:x|×|porsi|pcs|gelas|botol|buah)?$/i)){nm=m[1];q=+m[2]}
+  nm=nm.trim();const idx=matchItem(nm);
+  if(idx<0&&/\b(orang|tamu|reservasi|atas nama|tanggal|tgl|jam|dp|meja|menu|halo|selamat|terima kasih|thanks)\b/i.test(l))return;
+  out.push({qty:Math.max(1,Math.min(99,q)),idx,raw:nm})});
+ return out}
+//#parse-end
+let PV=[];
+function renderPrev(){
+ if(!PV.length){$("mPrev").innerHTML="";return}
+ const b=B.find(x=>x.id===$("mBook").value);
+ $("mPrev").innerHTML='<div class="hint" style="margin:0 0 6px">Cek hasil bacaan di bawah. Baris merah belum dikenali, pilih menunya atau hapus.</div>'+PV.map((r,i)=>`<div class="li" style="gap:8px;align-items:center;flex-wrap:wrap"><input class="mini" type="number" min="1" value="${r.qty}" data-pq="${i}" style="width:66px"><select class="mini" data-pi="${i}" style="flex:1;min-width:150px;max-width:100%"><option value="skip" ${r.key==="skip"?"selected":""}>(abaikan baris ini)</option>${CAT.map((c,k)=>`<option value="c${k}" ${r.key==="c"+k?"selected":""}>${esc(c.cat)} · ${esc(c.name)}</option>`).join("")}<option value="raw" ${r.key==="raw"?"selected":""}>Lainnya: ${esc(r.raw)}</option></select><button class="ib d" data-px="${i}">Hapus</button><small style="width:100%;color:${r.idx<0&&r.key==="skip"?"var(--bad)":"var(--mut)"}">Teks asli: ${esc(r.raw)}${r.idx<0&&r.key==="skip"?" (tidak dikenali)":""}</small></div>`).join("")+`<button class="btn" id="mSave" style="margin-top:14px;width:100%">Simpan Pesanan${b?" · "+esc(b.name):""}</button>`}
+$("mPrev").addEventListener("input",e=>{const q=e.target.closest("[data-pq]");if(q)PV[q.dataset.pq].qty=Math.max(1,parseInt(q.value,10)||1)});
+$("mPrev").addEventListener("change",e=>{const x=e.target.closest("[data-pi]");if(x)PV[x.dataset.pi].key=x.value});
+$("mPrev").addEventListener("click",e=>{const x=e.target.closest("[data-px]");if(x){PV.splice(+x.dataset.px,1);renderPrev();return}if(e.target.id==="mSave")saveOrder()});
+async function saveOrder(){const id=$("mBook").value,b=B.find(x=>x.id===id);if(!b){toast("Pilih reservasi dulu");return}
+ const m={};PV.forEach(r=>{if(r.key==="skip")return;const c=r.key==="raw"?{cat:"Lainnya",name:r.raw.trim()}:CAT[+r.key.slice(1)];if(!c)return;const k=c.cat+"|"+c.name;m[k]=m[k]||{cat:c.cat,item:c.name,qty:0};m[k].qty+=r.qty});
+ const orders=Object.values(m);if(!orders.length){toast("Belum ada menu yang dipilih");return}
+ await upd(id,{orders,orderRaw:$("mText").value,menu:true});toast("Pesanan "+b.name+" tersimpan")}
+function loadBook(){const b=B.find(x=>x.id===$("mBook").value);
+ if(b&&b.orders&&b.orders.length){PV=b.orders.map(o=>{const i=CAT.findIndex(c=>c.name===o.item&&c.cat===o.cat);return{qty:o.qty,key:i>=0?"c"+i:"raw",raw:o.item,idx:i}});$("mText").value=b.orderRaw||""}
+ else{PV=[];$("mText").value=""}
+ renderPrev()}
+function fillBook(){const iso=$("mDate").value,cur=$("mBook").value,l=B.filter(b=>b.date===iso).sort((a,b)=>a.ts-b.ts);
+ $("mBook").innerHTML=l.length?l.map(b=>`<option value="${esc(b.id)}">${b.orders&&b.orders.length?"✓ ":""}${esc(b.name)} · ${b.guests} org · ${esc(b.place)}</option>`).join(""):'<option value="">Belum ada reservasi di tanggal ini</option>';
+ if(l.some(b=>b.id===cur))$("mBook").value=cur}
+const CATS=["Makanan","Minuman"];
+function agg(iso){const L=B.filter(b=>b.date===iso).sort((a,b)=>a.ts-b.ts),tot={};let guests=0;
+ L.forEach(b=>{guests+=b.guests;(b.orders||[]).forEach(o=>{const c=o.cat||"Lainnya";tot[c]=tot[c]||{};tot[c][o.item]=(tot[c][o.item]||0)+o.qty})});
+ return{L,tot,guests,withO:L.filter(b=>b.orders&&b.orders.length),miss:L.filter(b=>!(b.orders&&b.orders.length))}}
+const catOrder=tot=>[...CATS,...Object.keys(tot).filter(c=>!CATS.includes(c))].filter(c=>tot[c]);
+const sortRows=o=>Object.entries(o).sort((x,y)=>y[1]-x[1]);
+function renderRecap(){const iso=$("mDate").value,a=agg(iso);$("rSub").textContent=a.L.length+" reservasi · "+a.guests+" tamu";let h="";const cs=catOrder(a.tot);
+ if(!cs.length)h+='<div class="hint">Belum ada pesanan menu yang tersimpan untuk tanggal ini.</div>';
+ cs.forEach(c=>{const rows=sortRows(a.tot[c]);h+=`<div class="sec" style="margin-top:14px"><h3 style="font-size:16px">${esc(c)}</h3><small>${rows.reduce((t,r)=>t+r[1],0)} porsi</small></div>`+rows.map(r=>`<div class="li"><span style="color:var(--ink)">${esc(r[0])}</span><b>${r[1]}</b></div>`).join("")});
+ if(a.withO.length)h+='<div class="sec" style="margin-top:22px"><h3 style="font-size:16px">Rincian per Reservasi</h3></div>'+a.withO.map(b=>`<div style="padding:10px 0;border-bottom:1px solid var(--line)"><b>${esc(b.name)}</b> <small style="color:var(--mut)">· ${esc(b.place)} · ${b.guests} tamu</small><br><small>${b.orders.map(o=>o.qty+"x "+esc(o.item)).join(", ")}</small></div>`).join("");
+ if(a.miss.length)h+=`<div class="note warn" style="margin-top:14px">Belum ada pesanan menu: ${a.miss.map(b=>esc(b.name)).join(", ")}</div>`;
+ $("rBody").innerHTML=h}
+function renderMenu(){if(!isAdmin)return;fillBook();renderRecap()}
+function recapText(iso){const a=agg(iso);let t=`REKAP MENU ${dl(iso)}\n${a.L.length} reservasi, ${a.guests} tamu\n`;
+ catOrder(a.tot).forEach(c=>{t+=`\n${c.toUpperCase()}\n`+sortRows(a.tot[c]).map(r=>`- ${r[0]}: ${r[1]}`).join("\n")+"\n"});
+ t+="\nPER RESERVASI\n"+a.withO.map(b=>`${b.name} (${b.place}, ${b.guests} tamu)\n`+b.orders.map(o=>`  ${o.qty}x ${o.item}`).join("\n")).join("\n");
+ if(a.miss.length)t+=`\n\nBelum ada pesanan: ${a.miss.map(b=>b.name).join(", ")}`;return t}
+function recapPdf(iso){
+ if(!window.jspdf){toast("Pustaka PDF belum termuat, cek koneksi internet");return}
+ const a=agg(iso);if(!a.L.length){toast("Belum ada reservasi di tanggal ini");return}
+ const doc=new window.jspdf.jsPDF({unit:"mm",format:"a4"}),LM=16,RM=194;let y=18;
+ const nl=h=>{if(y+h>282){doc.addPage();y=18}};
+ const T=(txt,x,sz,bold,al)=>{doc.setFont("helvetica",bold?"bold":"normal");doc.setFontSize(sz);doc.setTextColor(11,27,51);doc.text(String(txt),x,y,al?{align:al}:undefined)};
+ T("REKAP MENU BUKA PUASA - JHONNIA RESTO",LM,15,1);y+=7;T(dl(iso),LM,11);y+=5.5;
+ T("Reservasi: "+a.L.length+"   |   Total tamu: "+a.guests+"   |   Dicetak: "+new Date().toLocaleString("id-ID"),LM,9);y+=4;
+ doc.setDrawColor(28,99,214);doc.setLineWidth(.6);doc.line(LM,y,RM,y);y+=8;
+ const cs=catOrder(a.tot);
+ if(!cs.length){T("Belum ada pesanan menu yang tersimpan.",LM,10);y+=6}
+ cs.forEach(c=>{const rows=sortRows(a.tot[c]);nl(16);T(c.toUpperCase()+"  ("+rows.reduce((t,r)=>t+r[1],0)+" porsi)",LM,11,1);y+=2;doc.setDrawColor(200);doc.setLineWidth(.2);doc.line(LM,y,RM,y);y+=5.5;
+  rows.forEach(r=>{nl(7);T(r[0],LM+2,10);T(r[1],RM-2,10,1,"right");y+=6});y+=4});
+ if(a.withO.length){nl(16);y+=2;T("RINCIAN PER RESERVASI",LM,11,1);y+=2;doc.setDrawColor(28,99,214);doc.setLineWidth(.6);doc.line(LM,y,RM,y);y+=6;
+  a.withO.forEach((b,i)=>{nl(14);T((i+1)+". "+b.name+"  -  "+b.place+"  -  "+b.guests+" tamu",LM,10,1);y+=5.5;
+   catOrder(Object.fromEntries(Object.entries(b.orders.reduce((m,o)=>{const c=o.cat||"Lainnya";(m[c]=m[c]||[]).push(o);return m},{})))).length;
+   const g={};b.orders.forEach(o=>{const c=o.cat||"Lainnya";(g[c]=g[c]||[]).push(o.qty+"x "+o.item)});
+   catOrder(g).forEach(c=>{const ln=doc.splitTextToSize(c+": "+g[c].join(", "),RM-LM-6);ln.forEach(t=>{nl(6);T(t,LM+4,9.5);y+=5});});
+   y+=3;doc.setDrawColor(225);doc.setLineWidth(.2);doc.line(LM,y-1,RM,y-1);y+=3})}
+ if(a.miss.length){nl(14);y+=2;doc.splitTextToSize("Belum ada pesanan menu: "+a.miss.map(b=>b.name).join(", "),RM-LM).forEach(t=>{nl(6);T(t,LM,9,1);y+=5})}
+ const n=doc.getNumberOfPages();for(let i=1;i<=n;i++){doc.setPage(i);doc.setFont("helvetica","normal");doc.setFontSize(8);doc.setTextColor(120);doc.text("Halaman "+i+" / "+n,RM,290,{align:"right"})}
+ saveFile("Rekap_Menu_"+iso+".pdf",doc.output("blob"))}
+$("mParse").onclick=()=>{if(!$("mBook").value){toast("Pilih reservasi dulu");return}const t=$("mText").value.trim();if(!t){toast("Tempel pesanan dari WhatsApp dulu");return}
+ PV=parseOrder(t).map(r=>({qty:r.qty,key:r.idx>=0?"c"+r.idx:"skip",raw:r.raw,idx:r.idx}));if(!PV.length)toast("Tidak ada menu yang terbaca");renderPrev()};
+$("mDate").addEventListener("change",()=>{fillBook();loadBook();renderRecap()});$("mBook").addEventListener("change",loadBook);
+$("mCatSave").onclick=async()=>{const txt=$("mCat").value,c=parseCat(txt);if(!c.length){toast("Katalog kosong, isi minimal satu menu");return}CATTXT=txt;CAT=c;try{localStorage.setItem(LS+"cat",CATTXT)}catch(e){}
+ if(db)try{await db.doc("config/menu").set({text:CATTXT})}catch(e){toast("Gagal menyinkronkan katalog")}toast("Katalog tersimpan ("+CAT.length+" menu)");PV=[];renderPrev()};
+$("rPdf").onclick=()=>recapPdf($("mDate").value);
+$("rCopy").onclick=()=>{const txt=recapText($("mDate").value),ta=document.createElement("textarea");ta.value=txt;ta.style.cssText="position:fixed;opacity:0";document.body.appendChild(ta);ta.select();let ok=false;try{ok=document.execCommand("copy")}catch(x){}ta.remove();
+ if(!ok&&navigator.clipboard)navigator.clipboard.writeText(txt).then(()=>toast("Rekap disalin"),()=>toast("Gagal menyalin"));else toast(ok?"Rekap disalin, tinggal tempel":"Gagal menyalin")};
+function show(admin){$("publicView").classList.toggle("hid",admin);$("adminView").classList.toggle("hid",!admin);window.scrollTo(0,0);if(admin)renderAdmin()}
+$("backBtn").onclick=()=>{isAdmin=false;if(mode==="fb"){try{db.au.signOut()}catch(e){}B=[];adminSub=null}show(false)};
+const PINH="1ca028f07214879e7a13ac5fddab2db2f66149572a62e814e97e7ad4ba286f4c";let fails=0,lock=0;
+async function sha(t){const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(t));return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")}
+$("adminLink").onclick=e=>{e.preventDefault();if(isAdmin){show(true);return}$("pin").value="";$("pinModal").classList.add("on");setTimeout(()=>$("pin").focus(),60)};
+$("pinNo").onclick=()=>$("pinModal").classList.remove("on");
+$("pin").addEventListener("keydown",e=>{if(e.key==="Enter")$("pinGo").click()});
+$("pinGo").onclick=async()=>{
+ if(Date.now()<lock){toast("Terlalu banyak percobaan. Coba lagi sebentar.");return}
+ if(mode==="fb"){try{await db.au.signInWithEmailAndPassword(ADMIN_EMAIL,"jhonnia"+$("pin").value.trim());isAdmin=true;fails=0;$("pinModal").classList.remove("on");startAdminSync();show(true)}catch(e){fails++;$("pin").value="";if(fails>=5){lock=Date.now()+30000;fails=0}toast(e&&e.code==="auth/network-request-failed"?"Tidak ada koneksi internet":"PIN salah")}return}
+ let h="";try{h=await sha($("pin").value.trim())}catch(e){toast("Browser tidak mendukung verifikasi PIN");return}
+ if(h===PINH){isAdmin=true;fails=0;$("pinModal").classList.remove("on");startAdminSync();show(true)}
+ else{fails++;$("pin").value="";if(fails>=5){lock=Date.now()+30000;fails=0}toast("PIN salah")}};
+function startAdminSync(){if(!db||adminSub)return;
+ db.collection("config").onSnapshot(s=>{const d=s.docs.find(x=>x.id==="menu"),v=d&&d.data();if(v&&v.text&&v.text!==CATTXT){CATTXT=v.text;CAT=parseCat(CATTXT);try{localStorage.setItem(LS+"cat",CATTXT)}catch(e){}$("mCat").value=CATTXT;renderMenu()}},()=>{});
+adminSub=db.collection("bookings").onSnapshot(s=>{B=s.docs.map(d=>d.data()).filter(Boolean);saveLocal();renderAdmin()},()=>{adminSub=null})}
+function tab(k){document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("hid",p.id!==k));document.querySelectorAll(".tabs button").forEach(b=>b.classList.toggle("on",b.dataset.tab===k));if(k==="cek")renderAvail()}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-tab]");if(!b)return;tab(b.dataset.tab);$("tabs").scrollIntoView({behavior:"smooth",block:"start"})});
+
+// ===== Init =====
+const opts=DATES.map(d=>`<option value="${d.iso}">${esc(d.label)}</option>`).join("");
+$("date").innerHTML=opts;$("cdate").innerHTML=opts;$("aFilter").innerHTML='<option value="ALL">Semua tanggal</option>'+opts;$("dDate").innerHTML=opts;$("mDate").innerHTML=opts;$("mCat").value=CATTXT;
+loadLocal();renderAreas();renderAvail();
+
+(async()=>{
+ if(typeof firebase!=="undefined"&&FIREBASE_CONFIG.apiKey&&FIREBASE_CONFIG.databaseURL){
+  try{firebase.initializeApp(FIREBASE_CONFIG);const d=firebase.database(),au=firebase.auth();
+   try{await au.setPersistence(firebase.auth.Auth.Persistence.SESSION);await au.signOut()}catch(e){}
+   db={au,doc:p=>({set:v=>d.ref(p).set(v),update:v=>d.ref(p).update(v),delete:()=>d.ref(p).remove()}),
+    collection:p=>({onSnapshot:(cb,er)=>d.ref(p).on("value",sn=>{const v=sn.val()||{};cb({docs:Object.keys(v).map(k=>({id:k,data:()=>v[k]}))})},er)}),
+    txn:(p,fn)=>Promise.race([d.ref(p).transaction(fn).then(r=>r.committed),new Promise((_,j)=>setTimeout(()=>j(new Error("timeout")),12000))])};
+   mode="fb"}catch(e){db=null}
+ }else{try{db=(typeof claude!=="undefined")?await claude.use("db"):null;if(db)mode="claude"}catch(e){db=null}}
+ setSync();
+ if(!db)return;
+ db.collection("slots").onSnapshot(s=>{const m={};s.docs.forEach(d=>{const x=d.data()||{};m[d.id]={t1:Array.isArray(x.t1)&&x.t1.length===T1?x.t1:null,units:x.units||[]}});S=m;renderAvail();renderAdmin()},()=>{});
+ if(isAdmin)startAdminSync();
+})();
+})();
+</script>
+</body>
+</html>
