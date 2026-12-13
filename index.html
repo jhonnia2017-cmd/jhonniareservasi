@@ -61,7 +61,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--b2);box-shadow:0 0 0 
 .rule{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}.rule i{font-style:normal;font-size:22px;font-weight:800;color:var(--b2)}.rule b{display:block;margin:6px 0 4px}.rule p{margin:0;font-size:14px;color:var(--mut)}
 .bar{height:10px;border-radius:99px;background:var(--b3);overflow:hidden;margin:8px 0 4px}.bar div{height:100%;background:linear-gradient(90deg,var(--b2),var(--b1));border-radius:99px;transition:.4s}
 .av{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}@media(max-width:760px){.av{grid-template-columns:1fr 1fr}}
-.av .cell{border:1px solid var(--line);border-radius:16px;padding:16px;background:var(--card)}.av .cell b{font-size:22px;color:var(--b1)}.pill{display:inline-block;padding:3px 10px;border-radius:99px;font-size:12px;font-weight:700}.pill.y{background:#dcfce7;color:#166534}.pill.n{background:#fef3c7;color:#92400e}
+.av .cell{border:1px solid var(--line);border-radius:16px;padding:16px;background:var(--card)}.av .cell b{font-size:22px;color:var(--b1)}.pill{display:inline-block;padding:3px 10px;border-radius:99px;font-size:12px;font-weight:700}.pill.y{background:#dcfce7;color:#166534}.pill.r{background:#fde8ec;color:#a3182f}.pill.n{background:#fef3c7;color:#92400e}
 .tw{overflow-x:auto;border:1px solid var(--line);border-radius:16px;margin-top:16px}
 table{border-collapse:collapse;width:100%;min-width:1080px;font-size:14px}th{background:var(--b3);text-align:left;padding:12px 14px;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--mut)}td{padding:12px 14px;border-top:1px solid var(--line);vertical-align:top}
 .ib{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:7px 10px;cursor:pointer;font:inherit;font-size:13px;font-weight:600;color:var(--ink);text-decoration:none;display:inline-block}.ib.d{color:var(--bad)}
@@ -198,10 +198,15 @@ footer{margin-top:44px;background:#1c63d6;color:#e3efff;padding:34px 0;font-size
           <button class="btn" id="mParse">Baca Otomatis</button>
           <div id="mPrev" style="margin-top:14px"></div>
         </div>
-        <div class="card"><div class="sec"><h3>Katalog Menu</h3><small>Daftar menu yang dikenali sistem</small></div>
-          <textarea id="mCat" rows="11"></textarea>
-          <div class="hint">Tulis # Makanan atau # Minuman sebagai judul, lalu satu menu per baris. Nama lain (opsional) ditulis setelah tanda |, dipisah koma.</div>
-          <button class="btn ghost" id="mCatSave" style="margin-top:12px;box-shadow:none">Simpan Katalog</button>
+        <div class="card"><div class="sec"><h3>Tambah Menu</h3><small id="mCount"></small></div>
+          <div class="row"><div class="fg"><label for="nName">Nama menu</label><input id="nName" placeholder="Contoh: Nasi Goreng Kampung"></div><div class="fg"><label for="nCat">Kategori</label><select id="nCat"><option>Makanan</option><option>Minuman</option></select></div></div>
+          <div class="fg"><label for="nAlias">Nama lain / singkatan <span style="font-weight:500;color:var(--mut)">(opsional, pisahkan koma)</span></label><input id="nAlias" placeholder="Contoh: nasgor kampung, nasi goreng kampung"></div>
+          <button class="btn" id="nAdd">+ Tambah Menu</button>
+          <div id="mList" style="margin-top:16px"></div>
+          <details style="margin-top:14px"><summary style="cursor:pointer;font-weight:700;font-size:14px">Tempel banyak menu sekaligus</summary>
+            <textarea id="mCat" rows="10" style="margin-top:10px"></textarea>
+            <div class="hint">Tulis # Makanan atau # Minuman sebagai judul, lalu satu menu per baris. Nama lain ditulis setelah tanda |, dipisah koma.</div>
+            <button class="btn ghost" id="mCatSave" style="margin-top:12px;box-shadow:none">Simpan Katalog</button></details>
         </div>
       </div>
       <div class="card"><div class="sec"><h3>Rekap Menu</h3><small id="rSub"></small></div>
@@ -212,7 +217,7 @@ footer{margin-top:44px;background:#1c63d6;color:#e3efff;padding:34px 0;font-size
   </div>
 </div></div>
 
-<footer><div class="wrap"><b>Jhonnia Resto</b> · Reservasi Buka Puasa Ramadhan 2027<br>Admin WhatsApp: <b>0822-6927-3541</b><br><a href="#" class="adm" id="adminLink">Admin</a></div></footer>
+<footer><div class="wrap"><b>Jhonnia Resto</b> · Reservasi Buka Puasa Ramadhan 2027<br>Admin WhatsApp: <b>0822-6927-3541</b><br><span id="pubSync" style="font-size:11px;opacity:.75"></span><br><a href="#" class="adm" id="adminLink">Admin</a></div></footer>
 <div class="modal" id="pinModal"><div class="mb"><h2 style="font-size:22px">Akses Admin</h2><p class="sub" style="margin-bottom:14px">Masukkan PIN admin.</p><input id="pin" type="password" inputmode="numeric" autocomplete="off" placeholder="PIN" style="text-align:center;font-size:20px;letter-spacing:.3em;margin-bottom:12px"><button class="btn" id="pinGo" style="width:100%">Masuk</button><button class="btn ghost" id="pinNo" style="width:100%;margin-top:10px;box-shadow:none">Batal</button></div></div>
 
 <div class="modal" id="okModal"><div class="mb">
@@ -240,7 +245,7 @@ footer{margin-top:44px;background:#1c63d6;color:#e3efff;padding:34px 0;font-size
 // ISI DATA FIREBASE ANDA DI SINI (lihat PANDUAN-ONLINE.md). Jika kosong, web berjalan dalam mode lokal.
 const FIREBASE_CONFIG={apiKey:"AIzaSyBtznqMyj5o40ugK9o7zvGWLKEtowFaslQ",authDomain:"jhonnia-8be67.firebaseapp.com",databaseURL:"https://jhonnia-8be67-default-rtdb.asia-southeast1.firebasedatabase.app",projectId:"jhonnia-8be67",appId:"1:630164124371:web:ed068fb3f44bca6f021a26"};
 const ADMIN_EMAIL="admin@jhonniaresto.com";
-let mode="local";
+let mode="local",syncWhy="",syncErr="";
 const WA="6282269273541",DPP=20000,T1=23,SPT=4;
 const AREAS={
  l1:{n:"Meja Lantai 1",d:"23 meja · 92 kursi. Meja digabung otomatis, posisi diatur tim kami saat hari-H."},
@@ -295,7 +300,7 @@ async function commitSlot(iso,g,isL1,units){
 async function saveFile(name,blob){
  if(typeof claude!=="undefined"){try{const dd=await claude.use("downloads");if(dd){await dd.save({filename:name,data:blob});return}}catch(e){if(e&&e.code==="declined")return}}
  try{const u=URL.createObjectURL(blob),l=document.createElement("a");l.href=u;l.download=name;document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),1500)}catch(e){toast("Unduhan gagal")}}
-function setSync(){const e=$("syncState");e.className="pill "+(mode==="local"?"n":"y");e.textContent=mode==="fb"?"Online · realtime":mode==="claude"?"Tersinkron (claude.ai)":"Mode lokal · belum terhubung ke server"}
+function setSync(){const t=mode==="fb"?(syncErr?"Terhubung ke Firebase tapi ditolak: "+syncErr+" (cek Rules sudah di-Publish)":"Online · realtime"):mode==="claude"?"Tersinkron (claude.ai)":"Mode lokal · "+(syncWhy||"belum terhubung ke server"),c=syncErr?"r":mode==="local"?"n":"y",e=$("syncState");e.className="pill "+c;e.textContent=t;const q=$("pubSync");if(q)q.textContent="Status sistem: "+t+" · v4"}
 
 // ===== Form =====
 const f={area:"l1",units:new Set()};
@@ -505,7 +510,7 @@ function renderRecap(){const iso=$("mDate").value,a=agg(iso);$("rSub").textConte
  if(a.withO.length)h+='<div class="sec" style="margin-top:22px"><h3 style="font-size:16px">Rincian per Reservasi</h3></div>'+a.withO.map(b=>`<div style="padding:10px 0;border-bottom:1px solid var(--line)"><b>${esc(b.name)}</b> <small style="color:var(--mut)">· ${esc(b.place)} · ${b.guests} tamu</small><br><small>${b.orders.map(o=>o.qty+"x "+esc(o.item)).join(", ")}</small></div>`).join("");
  if(a.miss.length)h+=`<div class="note warn" style="margin-top:14px">Belum ada pesanan menu: ${a.miss.map(b=>esc(b.name)).join(", ")}</div>`;
  $("rBody").innerHTML=h}
-function renderMenu(){if(!isAdmin)return;fillBook();renderRecap()}
+function renderMenu(){if(!isAdmin)return;fillBook();renderRecap();renderCatList()}
 function recapText(iso){const a=agg(iso);let t=`REKAP MENU ${dl(iso)}\n${a.L.length} reservasi, ${a.guests} tamu\n`;
  catOrder(a.tot).forEach(c=>{t+=`\n${c.toUpperCase()}\n`+sortRows(a.tot[c]).map(r=>`- ${r[0]}: ${r[1]}`).join("\n")+"\n"});
  t+="\nPER RESERVASI\n"+a.withO.map(b=>`${b.name} (${b.place}, ${b.guests} tamu)\n`+b.orders.map(o=>`  ${o.qty}x ${o.item}`).join("\n")).join("\n");
@@ -535,8 +540,18 @@ function recapPdf(iso){
 $("mParse").onclick=()=>{if(!$("mBook").value){toast("Pilih reservasi dulu");return}const t=$("mText").value.trim();if(!t){toast("Tempel pesanan dari WhatsApp dulu");return}
  PV=parseOrder(t).map(r=>({qty:r.qty,key:r.idx>=0?"c"+r.idx:"skip",raw:r.raw,idx:r.idx}));if(!PV.length)toast("Tidak ada menu yang terbaca");renderPrev()};
 $("mDate").addEventListener("change",()=>{fillBook();loadBook();renderRecap()});$("mBook").addEventListener("change",loadBook);
-$("mCatSave").onclick=async()=>{const txt=$("mCat").value,c=parseCat(txt);if(!c.length){toast("Katalog kosong, isi minimal satu menu");return}CATTXT=txt;CAT=c;try{localStorage.setItem(LS+"cat",CATTXT)}catch(e){}
- if(db)try{await db.doc("config/menu").set({text:CATTXT})}catch(e){toast("Gagal menyinkronkan katalog")}toast("Katalog tersimpan ("+CAT.length+" menu)");PV=[];renderPrev()};
+async function saveCat(txt){const c=parseCat(txt);if(!c.length){toast("Katalog kosong, isi minimal satu menu");return false}CATTXT=txt;CAT=c;$("mCat").value=txt;try{localStorage.setItem(LS+"cat",CATTXT)}catch(e){}
+ if(db)try{await db.doc("config/menu").set({text:CATTXT})}catch(e){toast("Tersimpan di perangkat ini, tapi gagal ke server: "+((e&&e.message)||""))}
+ PV=[];renderPrev();renderCatList();return true}
+const catText=()=>[...new Set(CAT.map(c=>c.cat))].map(c=>"# "+c+"\n"+CAT.filter(m=>m.cat===c).map(m=>m.name+(m.al.length?" | "+m.al.join(", "):"")).join("\n")).join("\n");
+function renderCatList(){$("mCount").textContent=CAT.length+" menu";
+ $("mList").innerHTML=[...new Set(CAT.map(c=>c.cat))].map(c=>`<div class="sec" style="margin:10px 0 4px"><h3 style="font-size:15px">${esc(c)}</h3></div>`+CAT.map((m,i)=>m.cat===c?`<div class="li"><span style="color:var(--ink)">${esc(m.name)}${m.al.length?` <small>(${esc(m.al.join(", "))})</small>`:""}</span><button class="ib d" data-cd="${i}">Hapus</button></div>`:"").join("")).join("")}
+$("nAdd").onclick=async()=>{const name=$("nName").value.trim(),cat=$("nCat").value;if(!name){toast("Isi nama menu dulu");$("nName").focus();return}
+ if(CAT.some(m=>m.cat===cat&&norm(m.name)===norm(name))){toast("Menu itu sudah ada");return}
+ CAT.push({cat,name,al:$("nAlias").value.split(",").map(z=>z.trim()).filter(Boolean)});
+ if(await saveCat(catText())){$("nName").value="";$("nAlias").value="";toast(name+" ditambahkan");$("nName").focus()}};
+$("mList").addEventListener("click",async e=>{const d=e.target.closest("[data-cd]");if(!d)return;const m=CAT[+d.dataset.cd];if(m){CAT.splice(+d.dataset.cd,1);if(CAT.length)await saveCat(catText());else{toast("Minimal harus ada satu menu");CAT=parseCat(CATTXT)}renderCatList()}});
+$("mCatSave").onclick=async()=>{if(await saveCat($("mCat").value))toast("Katalog tersimpan ("+CAT.length+" menu)")};
 $("rPdf").onclick=()=>recapPdf($("mDate").value);
 $("rCopy").onclick=()=>{const txt=recapText($("mDate").value),ta=document.createElement("textarea");ta.value=txt;ta.style.cssText="position:fixed;opacity:0";document.body.appendChild(ta);ta.select();let ok=false;try{ok=document.execCommand("copy")}catch(x){}ta.remove();
  if(!ok&&navigator.clipboard)navigator.clipboard.writeText(txt).then(()=>toast("Rekap disalin"),()=>toast("Gagal menyalin"));else toast(ok?"Rekap disalin, tinggal tempel":"Gagal menyalin")};
@@ -549,13 +564,13 @@ $("pinNo").onclick=()=>$("pinModal").classList.remove("on");
 $("pin").addEventListener("keydown",e=>{if(e.key==="Enter")$("pinGo").click()});
 $("pinGo").onclick=async()=>{
  if(Date.now()<lock){toast("Terlalu banyak percobaan. Coba lagi sebentar.");return}
- if(mode==="fb"){try{await db.au.signInWithEmailAndPassword(ADMIN_EMAIL,"jhonnia"+$("pin").value.trim());isAdmin=true;fails=0;$("pinModal").classList.remove("on");startAdminSync();show(true)}catch(e){fails++;$("pin").value="";if(fails>=5){lock=Date.now()+30000;fails=0}toast(e&&e.code==="auth/network-request-failed"?"Tidak ada koneksi internet":"PIN salah")}return}
+ if(mode==="fb"){try{await db.au.signInWithEmailAndPassword(ADMIN_EMAIL,"jhonnia"+$("pin").value.trim());isAdmin=true;fails=0;$("pinModal").classList.remove("on");startAdminSync();show(true)}catch(e){fails++;$("pin").value="";if(fails>=5){lock=Date.now()+30000;fails=0}toast(e&&e.code==="auth/network-request-failed"?"Tidak ada koneksi internet":e&&e.code==="auth/operation-not-allowed"?"Aktifkan Email/Password di Firebase Authentication":"PIN salah, atau user admin belum dibuat di Firebase ("+((e&&e.code)||"")+")")}return}
  let h="";try{h=await sha($("pin").value.trim())}catch(e){toast("Browser tidak mendukung verifikasi PIN");return}
  if(h===PINH){isAdmin=true;fails=0;$("pinModal").classList.remove("on");startAdminSync();show(true)}
  else{fails++;$("pin").value="";if(fails>=5){lock=Date.now()+30000;fails=0}toast("PIN salah")}};
 function startAdminSync(){if(!db||adminSub)return;
  db.collection("config").onSnapshot(s=>{const d=s.docs.find(x=>x.id==="menu"),v=d&&d.data();if(v&&v.text&&v.text!==CATTXT){CATTXT=v.text;CAT=parseCat(CATTXT);try{localStorage.setItem(LS+"cat",CATTXT)}catch(e){}$("mCat").value=CATTXT;renderMenu()}},()=>{});
-adminSub=db.collection("bookings").onSnapshot(s=>{B=s.docs.map(d=>d.data()).filter(Boolean);saveLocal();renderAdmin()},()=>{adminSub=null})}
+adminSub=db.collection("bookings").onSnapshot(s=>{B=s.docs.map(d=>d.data()).filter(Boolean);saveLocal();renderAdmin()},e=>{adminSub=null;toast("Data reservasi tidak bisa dibaca: "+((e&&e.message)||"akses ditolak"))})}
 function tab(k){document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("hid",p.id!==k));document.querySelectorAll(".tabs button").forEach(b=>b.classList.toggle("on",b.dataset.tab===k));if(k==="cek")renderAvail()}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-tab]");if(!b)return;tab(b.dataset.tab);$("tabs").scrollIntoView({behavior:"smooth",block:"start"})});
 
@@ -565,17 +580,18 @@ $("date").innerHTML=opts;$("cdate").innerHTML=opts;$("aFilter").innerHTML='<opti
 loadLocal();renderAreas();renderAvail();
 
 (async()=>{
+ if(FIREBASE_CONFIG.apiKey){if(typeof firebase==="undefined")syncWhy="pustaka Firebase gagal dimuat (cek internet / pemblokir iklan)";else if(!FIREBASE_CONFIG.databaseURL)syncWhy="databaseURL belum diisi di FIREBASE_CONFIG"}else syncWhy="FIREBASE_CONFIG di index.html belum diisi";
  if(typeof firebase!=="undefined"&&FIREBASE_CONFIG.apiKey&&FIREBASE_CONFIG.databaseURL){
   try{firebase.initializeApp(FIREBASE_CONFIG);const d=firebase.database(),au=firebase.auth();
    try{await au.setPersistence(firebase.auth.Auth.Persistence.SESSION);await au.signOut()}catch(e){}
    db={au,doc:p=>({set:v=>d.ref(p).set(v),update:v=>d.ref(p).update(v),delete:()=>d.ref(p).remove()}),
     collection:p=>({onSnapshot:(cb,er)=>d.ref(p).on("value",sn=>{const v=sn.val()||{};cb({docs:Object.keys(v).map(k=>({id:k,data:()=>v[k]}))})},er)}),
     txn:(p,fn)=>Promise.race([d.ref(p).transaction(fn).then(r=>r.committed),new Promise((_,j)=>setTimeout(()=>j(new Error("timeout")),12000))])};
-   mode="fb"}catch(e){db=null}
- }else{try{db=(typeof claude!=="undefined")?await claude.use("db"):null;if(db)mode="claude"}catch(e){db=null}}
+   mode="fb"}catch(e){db=null;syncWhy="gagal inisialisasi: "+((e&&e.message)||e)}
+ }else{try{db=(typeof claude!=="undefined")?await claude.use("db"):null;if(db){mode="claude";syncWhy=""}}catch(e){db=null}}
  setSync();
  if(!db)return;
- db.collection("slots").onSnapshot(s=>{const m={};s.docs.forEach(d=>{const x=d.data()||{};m[d.id]={t1:Array.isArray(x.t1)&&x.t1.length===T1?x.t1:null,units:x.units||[]}});S=m;renderAvail();renderAdmin()},()=>{});
+ db.collection("slots").onSnapshot(s=>{const m={};s.docs.forEach(d=>{const x=d.data()||{};m[d.id]={t1:Array.isArray(x.t1)&&x.t1.length===T1?x.t1:null,units:x.units||[]}});S=m;syncErr="";setSync();renderAvail();renderAdmin()},e=>{syncErr=(e&&e.message)||"akses ditolak";setSync()});
  if(isAdmin)startAdminSync();
 })();
 })();
